@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusBite | School Canteen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+<header class="site-nav">
+  <a class="nav-brand" href="index.html"><span class="nav-logo">🍱</span><span>Campus<span class="green-word">Bite</span><small>SCHOOL CANTEEN</small></span></a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+  <nav class="nav-links" id="navLinks">
+    <a class="current" href="index.html">Home</a>
+    <a href="index.html#menu">Menu</a>
+    <a class="" href="order.html">Order</a>
+    <a class="" href="services.html">Services</a>
+    <a class="" href="contact.html">Contact</a>
+    <a class="" href="about.html">About</a>
+  </nav>
+  <button class="nav-order-cart" id="cartJump">🛒 <span>Cart</span> <b id="cartCount">0</b></button><form class="nav-search" id="siteSearch"><input type="search" id="siteSearchInput" placeholder="Search meals or pages..." aria-label="Search"><button type="submit" aria-label="Search">⌕</button></form>
+</header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="live-dot"></span> FRESHLY PREPARED TODAY</span>
+        <h1>Your break.<br><span>Your favourite food.</span></h1>
+        <p>Skip the queue and order your school-canteen favourites in just a few taps.</p>
+        <a class="primary-btn" href="#menu">Explore today's menu <span>→</span></a>
+        <div class="hero-meta"><span>✓ Easy ordering</span><span>✓ Secure checkout</span><span>✓ Quick pickup</span></div>
+      </div>
+      <div class="hero-art"><div class="art-circle"></div><div class="food-emoji">🍛</div><div class="float-card float-one">🥗 <span><b>Fresh meals</b><small>Made daily</small></span></div><div class="float-card float-two">⏱️ <span><b>Quick pickup</b><small>Less waiting</small></span></div></div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-heading"><div><span class="eyebrow">WHAT'S COOKING?</span><h2>Today's menu</h2><p>Choose a meal, customise it, and place your order.</p></div><span class="menu-date" id="todayLabel">TODAY'S SPECIALS</span></div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-category="All">All meals</button>
+        <button class="filter" data-category="Meals">Meals</button>
+        <button class="filter" data-category="Snacks">Snacks</button>
+        <button class="filter" data-category="Drinks">Drinks</button>
+      </div>
+      <div class="meal-grid" id="mealGrid"></div>
+    </section>
+
+    <section class="steps-section" id="how">
+      <div class="section-heading centered"><span class="eyebrow">SIMPLE AS 1, 2, 3</span><h2>Lunch made easier</h2><p>From menu to pickup, your order stays organised.</p></div>
+      <div class="steps-grid"><article class="step-card"><span class="step-num">01</span><div class="step-icon">🍽️</div><h3>Choose your meal</h3><p>Browse the menu and add your favourite food to the cart.</p></article><article class="step-card"><span class="step-num">02</span><div class="step-icon">🧾</div><h3>Review & confirm</h3><p>Check your order details and confirm your pickup order.</p></article><article class="step-card"><span class="step-num">03</span><div class="step-icon">🎉</div><h3>Pick up & enjoy</h3><p>Track your order status and collect it when it's ready.</p></article></div>
+    </section>
+
+    <section class="orders-section" id="orders">
+      <div class="section-heading"><div><span class="eyebrow">ORDER HISTORY</span><h2>My orders</h2><p>Keep track of your recent canteen orders.</p></div></div>
+      <div class="orders-list" id="ordersList"><div class="empty-state"><span>🧾</span><h3>No orders yet</h3><p>Your placed orders will appear here.</p></div></div>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="index.html"><span class="brand-icon">🍱</span><span>Campus<span class="brand-accent">Bite</span><small>SCHOOL CANTEEN</small></span></a><p>Good food. Better breaks.</p><small>© 2026 CampusBite · School Canteen Ordering</small></footer>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <dialog id="mealDialog" class="modal">
+    <form method="dialog" class="modal-close-form"><button class="icon-close" aria-label="Close">×</button></form>
+    <div id="mealDetail"></div>
+  </dialog>
+
+  <dialog id="cartDialog" class="modal cart-modal">
+    <form method="dialog" class="modal-close-form"><button class="icon-close" aria-label="Close">×</button></form>
+    <div class="modal-heading"><span class="eyebrow">ALMOST THERE</span><h2>Your order</h2><p>Review your items before confirming.</p></div>
+    <div id="cartItems"></div>
+    <div class="cart-total"><span>Total</span><strong id="cartTotal">Nu. 0</strong></div>
+    <label class="field-label" for="studentName">Student name</label><input id="studentName" class="text-field" placeholder="Enter your name">
+    <label class="field-label" for="pickupTime">Pickup time</label><select id="pickupTime" class="text-field"><option>Next break</option><option>12:30 PM lunch</option><option>1:00 PM lunch</option><option>After class</option></select>
+    <button class="primary-btn full-btn" id="placeOrder">Confirm order <span>→</span></button>
+    <p class="fine-print">Demo checkout only. No real payment is processed.</p>
+  </dialog>
+
+  <dialog id="statusDialog" class="modal status-modal">
+    <form method="dialog" class="modal-close-form"><button class="icon-close" aria-label="Close">×</button></form>
+    <div class="status-hero"><div class="status-check">✓</div><span class="eyebrow">ORDER RECEIVED</span><h2>Order confirmed!</h2><p>Your canteen order has been saved.</p></div>
+    <div class="ticket"><span>ORDER NUMBER</span><strong id="orderNumber">CB-001</strong><div class="ticket-divider"></div><div class="ticket-row"><span>Pickup</span><b id="confirmedPickup">Next break</b></div><div class="ticket-row"><span>Total</span><b id="confirmedTotal">Nu. 0</b></div></div>
+    <button class="primary-btn full-btn" id="viewOrders">View my orders <span>→</span></button>
+  </dialog>
+
+  <script src="js/script.js"></script>\n  <script src="js/pages.js"></script>
+</body>
+</html>

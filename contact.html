@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#145c48"><title>Contact | CampusBite</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/pages.css">
+</head><body>
+<header class="site-nav">
+  <a class="nav-brand" href="index.html"><span class="nav-logo">🍱</span><span>Campus<span class="green-word">Bite</span><small>SCHOOL CANTEEN</small></span></a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+  <nav class="nav-links" id="navLinks">
+    <a class="" href="index.html">Home</a>
+    <a href="index.html#menu">Menu</a>
+    <a class="" href="order.html">Order</a>
+    <a class="" href="services.html">Services</a>
+    <a class="current" href="contact.html">Contact</a>
+    <a class="" href="about.html">About</a>
+  </nav>
+  <form class="nav-search" id="siteSearch"><input type="search" id="siteSearchInput" placeholder="Search meals or pages..." aria-label="Search"><button type="submit" aria-label="Search">⌕</button></form>
+</header>
+<main class="page-main"><section class="simple-hero contact-hero"><span class="eyebrow">WE'RE HERE TO HELP</span><h1>Get in <span>touch.</span></h1><p>Have a question about the menu or your canteen order? Send us a message using the form below.</p></section>
+<section class="contact-layout content-section"><div class="contact-info"><span class="eyebrow">CONTACT CAMPUSBITE</span><h2>Let's talk about your canteen experience.</h2><p>Use this demo form to share feedback, ask a question, or tell us how we can improve.</p><div class="contact-method"><span>✉️</span><div><b>Email</b><small>canteen@example.com</small></div></div><div class="contact-method"><span>🕘</span><div><b>Typical support hours</b><small>School days · during school hours</small></div></div><div class="contact-method"><span>📍</span><div><b>Location</b><small>Your school canteen</small></div></div><div class="contact-tip">Please do not include passwords or sensitive personal information in this demo form.</div></div>
+<form class="contact-form" id="contactForm"><h2>Send a message</h2><p>Fields marked with * are required.</p><label for="contactName">Your name *</label><input id="contactName" name="name" required maxlength="80" placeholder="Enter your name"><label for="contactEmail">Email address *</label><input id="contactEmail" name="email" type="email" required placeholder="you@example.com"><label for="contactTopic">Topic</label><select id="contactTopic" name="topic"><option>General question</option><option>Menu feedback</option><option>Order support</option><option>Suggestion</option></select><label for="contactMessage">Message *</label><textarea id="contactMessage" name="message" required minlength="5" maxlength="1000" rows="5" placeholder="How can we help?"></textarea><button class="page-btn form-submit" type="submit">Send message <span>→</span></button><p class="form-note" id="formNote" aria-live="polite">Demo form only; no email is sent.</p></form></section></main>
+<footer class="site-footer"><a class="nav-brand" href="index.html"><span class="nav-logo">🍱</span><span>Campus<span class="green-word">Bite</span><small>SCHOOL CANTEEN</small></span></a><p>Good food. Better breaks.</p><small>© 2026 CampusBite · School Canteen Ordering</small></footer>
+<div class="page-toast" id="pageToast" role="status"></div>
+<script src="js/pages.js"></script>
+</body></html>
