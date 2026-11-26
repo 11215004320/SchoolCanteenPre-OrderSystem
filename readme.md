@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CampusBite — School Canteen Ordering Website
 
 ## Pages
@@ -14,3 +15,10 @@
 
 ## Notes
 This is a front-end demo using HTML, CSS and JavaScript. Orders are saved in the current browser's `localStorage`. The contact form only displays a demo confirmation. There is no backend database, student authentication, email sending, canteen staff dashboard or payment processing.
+=======
+This site helps Custommer to Order the meals or foods.
+
+Home, About, Services, Order, Menue
+	
+Menue images, Location, Shop Images
+>>>>>>> 263fe2fdfe0708acdae0402b2867491e35c02d86
