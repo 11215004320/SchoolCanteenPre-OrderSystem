@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 const meals = [
  {id:1,name:"Chicken Thukpa",category:"Meals",price:45,emoji:"🍜",color:"orange",tag:"POPULAR",rating:"4.9",desc:"Warm noodle soup with chicken, fresh vegetables and a comforting Bhutanese-style broth."},
  {id:2,name:"Veg Fried Rice",category:"Meals",price:35,emoji:"🍚",color:"green",tag:"VEGETARIAN",rating:"4.8",desc:"Fluffy fried rice tossed with colourful vegetables and a light savoury seasoning."},
@@ -193,4 +193,3 @@ function runAll() {
         setTimeout(() => runFunction(i), i * 200);
     }
 }
->>>>>>> 263fe2fdfe0708acdae0402b2867491e35c02d86
